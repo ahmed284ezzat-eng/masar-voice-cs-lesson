@@ -1,0 +1,106 @@
+{
+ "nohear": {
+  "file": "nohear.mp3",
+  "seconds": 7.04
+ },
+ "norepeat": {
+  "file": "norepeat.mp3",
+  "seconds": 2.0
+ },
+ "q1p": {
+  "file": "q1p.mp3",
+  "seconds": 16.48
+ },
+ "q1r": {
+  "file": "q1r.mp3",
+  "seconds": 8.96
+ },
+ "q1w": {
+  "file": "q1w.mp3",
+  "seconds": 10.6
+ },
+ "q2p": {
+  "file": "q2p.mp3",
+  "seconds": 13.6
+ },
+ "q2r": {
+  "file": "q2r.mp3",
+  "seconds": 5.04
+ },
+ "q2w": {
+  "file": "q2w.mp3",
+  "seconds": 7.4
+ },
+ "q3p": {
+  "file": "q3p.mp3",
+  "seconds": 13.52
+ },
+ "q3r": {
+  "file": "q3r.mp3",
+  "seconds": 8.16
+ },
+ "q3w": {
+  "file": "q3w.mp3",
+  "seconds": 8.72
+ },
+ "rbody": {
+  "file": "rbody.mp3",
+  "seconds": 21.6
+ },
+ "rs0": {
+  "file": "rs0.mp3",
+  "seconds": 5.48
+ },
+ "rs1": {
+  "file": "rs1.mp3",
+  "seconds": 3.76
+ },
+ "rs2": {
+  "file": "rs2.mp3",
+  "seconds": 3.2
+ },
+ "rs3": {
+  "file": "rs3.mp3",
+  "seconds": 2.92
+ },
+ "rtail": {
+  "file": "rtail.mp3",
+  "seconds": 13.92
+ },
+ "s01": {
+  "file": "s01.mp3",
+  "seconds": 21.52
+ },
+ "s02": {
+  "file": "s02.mp3",
+  "seconds": 21.84
+ },
+ "s03": {
+  "file": "s03.mp3",
+  "seconds": 21.48
+ },
+ "s04": {
+  "file": "s04.mp3",
+  "seconds": 16.72
+ },
+ "s05": {
+  "file": "s05.mp3",
+  "seconds": 18.52
+ },
+ "s06": {
+  "file": "s06.mp3",
+  "seconds": 19.16
+ },
+ "s07": {
+  "file": "s07.mp3",
+  "seconds": 18.16
+ },
+ "s08": {
+  "file": "s08.mp3",
+  "seconds": 17.44
+ },
+ "s09": {
+  "file": "s09.mp3",
+  "seconds": 6.32
+ }
+}

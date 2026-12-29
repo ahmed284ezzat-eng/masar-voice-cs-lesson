@@ -1,0 +1,16 @@
+# Sound: the 26 narration clips play with what Windows already has, so the
+# lesson speaks without any of these. Text to speech covers the few lines that
+# have no recording (the nudges and the setup notices).
+pyttsx3>=2.90
+
+# Microphone answers. Without it the lesson runs on the keyboard, which is a
+# supported way to use it, not a failure.
+SpeechRecognition>=3.10
+
+# Correct Arabic on screen: Tk 8.6 does not join or reorder Arabic letters.
+arabic-reshaper>=3.0.0
+python-bidi>=0.4.2
+
+# Optional, for answers without internet:
+#   pip install vosk sounddevice
+#   then download an Arabic model and point MASAR_VOSK_MODEL at its folder.
